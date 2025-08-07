@@ -1,0 +1,11 @@
+ScheduleID	TeacherID	CourseID	HallID	DateID	TimeID
+1	1	1	1	1	1
+2	1	2	1	2	2
+3	2	3	2	3	1
+4	2	4	2	4	3
+5	3	5	3	5	2
+6	4	6	3	6	1
+7	5	7	1	7	2
+8	5	8	1	8	3
+9	6	11	2	9	1
+10	6	12	2	10	2
